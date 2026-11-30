@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Quota async="false" continueOnError="false" enabled="true" name="Quota-5PerMinute">
+    <DisplayName>Quota-5PerMinute</DisplayName>
+    <Allow count="5"/>
+    <Interval>1</Interval>
+    <TimeUnit>minute</TimeUnit>
+    <Identifier ref="client_id"/>
+    <Distributed>true</Distributed>
+    <Synchronous>true</Synchronous>
+</Quota>

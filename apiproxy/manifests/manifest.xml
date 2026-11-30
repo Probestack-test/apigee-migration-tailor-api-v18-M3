@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="Quota-3PerMinute" version="SHA-512:1e0020a88ea43eb7080ec0948d29f3011fc78f28241ee0de4a98ad17de7b0e9ed38eae2e28b712f70f7d4ffad13ad72ca7a73457f594c6fa2156a15baa7b9640"/>
+        <VersionInfo resourceName="Quota-5PerMinute" version="SHA-512:d2d6ea3c91dc6d6d2084ab54fc4b7348f835387d5a25066f2165946b57ce82a9a5f86567feb52bdea5176eafe7d44562019c08465fd0cc6831badfae7b080929"/>
+        <VersionInfo resourceName="SpikeArrest-3PerMinute-PerIp" version="SHA-512:6a684a9f8c6646516c503be254dd018c3c2432b9f4920a29aaf5730b1d01e65e5e403dd301dc68839fd3fad199a12c49511c636a8e2ae62ec7709d28fe40e1b5"/>
+        <VersionInfo resourceName="SpikeArrest-3PerMinute-PerPartner" version="SHA-512:ae573b999cdcc04d7907e64c3c84e1308bf66169e3e29d551bda922d60737d9e10924f4f53602d58dcea852ca9f7cc79542ebd2187728ba8c55855be3e727bef"/>
+        <VersionInfo resourceName="SpikeArrest-5PerSecond" version="SHA-512:00dbf0a395f4407068659e2c0588e83d0c606048d380b53f7bbf2a893a09d377fcb32d052c4e1eee8c385dfbb2628942ba8627fdc39459535ef3f890bf16738d"/>
+        <VersionInfo resourceName="SpikeArrest-6PerMinute" version="SHA-512:46eca8ca1869ed9bea4df3a53722e962f04e68c9a7bbbf10bcfd53915ab1fa63b4fbdaf50e73dd4117c709deab10136e968113265645b4a4f9d4874eb374a614"/>
+        <VersionInfo resourceName="verify-api-key" version="SHA-512:278edfdbd8e45afc7f8c8ea5f715a65912081ffa65295a75459fa9f6f6c6a2af4593537fb2770b8dfe07271e68f42cfc8dbf6e5db747dbb5e1016c0950188c14"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:99e4711c5950fa654c66c8f9f776b6d840f402e75ce2ded1e39bbe33703df1e1d548f1bf780b19b69ec689a934691b0e473301aade38080066aefe0308b8fe3b"/>
+    </ProxyEndpoints>
+    <Resources/>
+    <SharedFlows/>
+    <TargetEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:5fc360656b12a6113a8b098f2a9aa9c8c572d3cf2b3198f4e05ae2524051d40635bd5edce69fb2c79237d0098014c31dc579d64f1899f7790724ba3184180b6c"/>
+    </TargetEndpoints>
+</Manifest>
