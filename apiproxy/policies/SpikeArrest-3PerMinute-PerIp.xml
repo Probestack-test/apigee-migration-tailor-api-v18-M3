@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SpikeArrest async="false" continueOnError="false" enabled="true" name="SpikeArrest-3PerMinute-PerIp">
+    <DisplayName>SpikeArrest-3PerMinute-PerIp</DisplayName>
+    <Rate>3pm</Rate>
+    <Identifier ref="proxy.client.ip"/>
+    <UseEffectiveCount>false</UseEffectiveCount>
+</SpikeArrest>
