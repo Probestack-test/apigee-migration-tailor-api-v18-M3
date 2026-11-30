@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="1" name="apigee-migration-tailor-api-v18">
+    <Basepaths>/api/v18</Basepaths>
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1790933410661</CreatedAt>
+    <CreatedBy>prakat@financialdataexchange.org</CreatedBy>
+    <Description>Auth and rate-limit lab for the Edge to Kong parity collection: API key in the PreFlow, then /quota (Quota 5 a minute per app), /spike (SpikeArrest 6 a minute per app), /two-limits (SpikeArrest 5 a second plus Quota 3 a minute), /per-ip (SpikeArrest 3 a minute per caller IP) and /per-partner (SpikeArrest 3 a minute per x-partner-id header). Backend: httpbin.org/anything. Safe to delete.</Description>
+    <DisplayName>apigee-migration-tailor-api-v18</DisplayName>
+    <LastModifiedAt>1790933410661</LastModifiedAt>
+    <LastModifiedBy>prakat@financialdataexchange.org</LastModifiedBy>
+    <ManifestVersion>SHA-512:fc4f72b2864152749975d21cdf8799f64f224bfcba2bd8aae40145fca362b8d2db8d42c0013ebff49d5d73a0c833b9fb267c5666bd03bee86cf3e4da0a5aa15c:ap-northeast-1</ManifestVersion>
+    <Policies>
+        <Policy>Quota-3PerMinute</Policy>
+        <Policy>Quota-5PerMinute</Policy>
+        <Policy>SpikeArrest-3PerMinute-PerIp</Policy>
+        <Policy>SpikeArrest-3PerMinute-PerPartner</Policy>
+        <Policy>SpikeArrest-5PerSecond</Policy>
+        <Policy>SpikeArrest-6PerMinute</Policy>
+        <Policy>verify-api-key</Policy>
+    </Policies>
+    <ProxyEndpoints>
+        <ProxyEndpoint>default</ProxyEndpoint>
+    </ProxyEndpoints>
+    <Resources/>
+    <Spec></Spec>
+    <TargetServers/>
+    <TargetEndpoints>
+        <TargetEndpoint>default</TargetEndpoint>
+    </TargetEndpoints>
+</APIProxy>

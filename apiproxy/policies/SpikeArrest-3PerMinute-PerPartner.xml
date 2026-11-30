@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SpikeArrest async="false" continueOnError="false" enabled="true" name="SpikeArrest-3PerMinute-PerPartner">
+    <DisplayName>SpikeArrest-3PerMinute-PerPartner</DisplayName>
+    <Rate>3pm</Rate>
+    <Identifier ref="request.header.x-partner-id"/>
+    <UseEffectiveCount>false</UseEffectiveCount>
+</SpikeArrest>

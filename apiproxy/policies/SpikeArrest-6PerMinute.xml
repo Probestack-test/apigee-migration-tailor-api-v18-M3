@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SpikeArrest async="false" continueOnError="false" enabled="true" name="SpikeArrest-6PerMinute">
+    <DisplayName>SpikeArrest-6PerMinute</DisplayName>
+    <Rate>6pm</Rate>
+    <Identifier ref="client_id"/>
+    <UseEffectiveCount>true</UseEffectiveCount>
+</SpikeArrest>
